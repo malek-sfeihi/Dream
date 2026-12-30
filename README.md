@@ -18,6 +18,11 @@
 </div>
 
 ---
+## 🎬 Vidéo du jeu
+
+**[▶️ Regarder la partie complète](https://drive.google.com/file/d/1DtRLfda36IdH1SO7u2KZIiD7zkURcDNu/view?usp=sharing)**
+
+---
 
 ## 📖 L'histoire de Malek
 
@@ -139,7 +144,7 @@ Des îles flottent dans la nuit. Certaines plateformes n'existent que dans le r�
 - **Personnage jouable** : Starter Assets, Unity Technologies
 - **Décors** : Nature Kit et Furniture Kit, Kenney (CC0)
 - **Polices** : Cinzel Decorative et Quicksand, Google Fonts (OFL)
-- **Sons** : À COMPLÉTER (titre, auteur, lien, licence)
+- **Musiques et effets sonores** : [Mixkit](https://mixkit.co) (licence gratuite Mixkit) et [Kenney](https://kenney.nl) (CC0)
 - **Boîte à musique, Malek, clé, cylindre, cage et tableaux** : créés pour le jeu
 
 ---
